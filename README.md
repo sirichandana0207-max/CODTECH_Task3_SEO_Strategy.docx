@@ -25,5 +25,7 @@ This project contains a comprehensive SEO strategy developed for GlowNest Skinca
 - Microsoft Word
 - SEO Planning Techniques.
 
+**OUTPUT**
+[CODTECH_Task3_SEO_Strategy.docx.pdf](https://github.com/user-attachments/files/27887195/CODTECH_Task3_SEO_Strategy.docx.pdf)
 Created as part of CODTECH Digital Marketing Internship.
 
